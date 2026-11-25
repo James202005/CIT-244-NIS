@@ -1,0 +1,63 @@
+============================================================================
+  SYSTEM HEALTH & ANOMALY REPORT
+============================================================================
+Overall status    : ATTENTION NEEDED - 19 unusual reading(s) (4 critical, 15 warnings)
+Log checked       : /mnt/hgfs/vmshared/linux-monitor/logs/demo_monitor.log
+Readings checked  : 17
+Alert limits      : CPU over 90%, Disk Space over 90%, Memory over 85%
+Spike detection   : automatic (smart baseline)
+
+--- Typical System Usage (What Was Normal In This Log) ---
+Component     Unit     Typical     Lowest       Peak
+CPU           %           23.3       15.8      100.0
+Memory        %           28.7       28.6       28.9
+Disk Space    %           85.0       85.0       85.0
+Disk I/O      KB/s         1.7        0.0   108633.8
+Download      KB/s         0.0        0.0        7.3
+Upload        KB/s         0.0        0.0        7.3
+
+--- Unusual Activity Found: 19 reading(s) across 4 incident(s) (CRITICAL: 4, WARNING: 15) ---
+
+Grouped Incidents:
+  #1 [CRITICAL] CPU         peak     100.0% | 2026-11-25 21:39:03 -> 21:39:40 (37s, 7 readings) | Top app: Terminal Shell (bash) (41.6%)
+  #2 [WARNING ] Disk I/O    peak 106.1 MB/s | 2026-11-25 21:39:08 -> 21:39:38 (30s, 6 readings)
+  #3 [WARNING ] Download    peak   7.3 KB/s | 2026-11-25 21:39:30 -> 21:39:35 (5s, 3 readings)
+  #4 [WARNING ] Upload      peak   7.3 KB/s | 2026-11-25 21:39:30 -> 21:39:35 (5s, 3 readings)
+
+Detailed Readings:
+  [2026-11-25 21:39:03] WARNING  CPU              36.9% -> much higher than typical (23.3%) | Top app: Kali Desktop Manager (xfwm4) (2.3%)
+  [2026-11-25 21:39:08] WARNING  Disk I/O    169.5 KB/s -> much higher than typical (1.7KB/s)
+  [2026-11-25 21:39:25] WARNING  CPU              44.0% -> much higher than typical (23.3%) | Top app: Kali Desktop Manager (xfwm4) (2.3%)
+  [2026-11-25 21:39:25] WARNING  Disk I/O      5.9 MB/s -> much higher than typical (1.7KB/s)
+  [2026-11-25 21:39:27] WARNING  Disk I/O      2.4 MB/s -> much higher than typical (1.7KB/s)
+  [2026-11-25 21:39:30] WARNING  CPU              75.4% -> much higher than typical (23.3%) | Top app: Terminal Shell (bash) (39.8%)
+  [2026-11-25 21:39:30] WARNING  Disk I/O    106.1 MB/s -> much higher than typical (1.7KB/s)
+  [2026-11-25 21:39:30] WARNING  Download      4.7 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 21:39:30] WARNING  Upload        4.7 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 21:39:33] CRITICAL CPU              99.8% -> exceeded 90% alert limit; much higher than typical (23.3%) | Top app: Terminal Shell (bash) (40.1%)
+  [2026-11-25 21:39:33] WARNING  Disk I/O    111.6 KB/s -> much higher than typical (1.7KB/s)
+  [2026-11-25 21:39:33] WARNING  Download      7.3 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 21:39:33] WARNING  Upload        7.3 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 21:39:35] CRITICAL CPU             100.0% -> exceeded 90% alert limit; much higher than typical (23.3%) | Top app: Terminal Shell (bash) (41.5%)
+  [2026-11-25 21:39:35] WARNING  Download      6.8 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 21:39:35] WARNING  Upload        6.8 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 21:39:38] CRITICAL CPU             100.0% -> exceeded 90% alert limit; much higher than typical (23.3%) | Top app: Terminal Shell (bash) (41.4%)
+  [2026-11-25 21:39:38] WARNING  Disk I/O     42.1 KB/s -> much higher than typical (1.7KB/s)
+  [2026-11-25 21:39:40] CRITICAL CPU             100.0% -> exceeded 90% alert limit; much higher than typical (23.3%) | Top app: Terminal Shell (bash) (41.6%)
+
+Affected parts    : CPU (7), Disk I/O (6), Download (3), Upload (3)
+Severity breakdown: 4 Critical, 15 Warning (4 grouped incident(s))
+
+--- What This Means ---
+  * CPU: High CPU slows down the computer — check or close the busiest app listed above.
+  * Disk I/O: Heavy disk reading/writing detected (for example, a large file copy, backup, or scan).
+  * Download: Unusual download spike — check active downloads, updates, or streaming.
+  * Upload: Unusual upload spike — check file uploads, backups, or background transfers.
+
+--- Top Resource-Heavy Apps (Log Summary) ---
+App Name                     Resource    Peak  Typical   Times #1  Recommendation
+Terminal Shell (bash)        CPU        41.6%    40.9%       5/17  System service (keep running)
+System Image Loader (glycin) CPU        23.8%    23.8%       1/17  System service (keep running)
+Firefox Web Browser          Memory      5.2%     5.1%      17/17  Safe to close if unused
+Kali Desktop Manager (xfwm4) CPU         2.3%     2.3%      11/17  System service (keep running)
+============================================================================

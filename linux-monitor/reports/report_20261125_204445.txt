@@ -1,0 +1,142 @@
+============================================================================
+  SYSTEM HEALTH & ANOMALY REPORT
+============================================================================
+Overall status    : ATTENTION NEEDED - 82 unusual reading(s) (0 critical, 82 warnings)
+Log checked       : /mnt/hgfs/vmshared/linux-monitor/logs/system_monitor.log
+Readings checked  : 163
+Alert limits      : CPU over 90%, Disk Space over 90%, Memory over 85%
+Spike detection   : automatic (robust, sensitivity 2x)
+
+--- Typical System Usage (What Was Normal In This Log) ---
+Component     Unit     Typical     Lowest       Peak
+CPU           %           15.9        8.6       52.3
+Memory        %           22.8       22.6       28.8
+Disk Space    %           85.0       85.0       85.0
+Disk I/O      KB/s         0.0        0.0      119.6
+Download      KB/s         0.0        0.0        0.1
+Upload        KB/s         0.0        0.0        0.1
+
+--- Unusual Activity Found: 82 reading(s) across 28 incident(s) (CRITICAL: 0, WARNING: 82) ---
+
+Grouped Incidents:
+  #1 [WARNING ] Disk I/O    peak  45.0 KB/s | 2026-11-25 19:11:38 (1 reading)
+  #2 [WARNING ] Disk I/O    peak  25.2 KB/s | 2026-11-25 19:12:10 (1 reading)
+  #3 [WARNING ] CPU         peak      34.0% | 2026-11-25 19:12:35 -> 19:12:53 (18s, 6 readings) | Top app: xfwm4(1610:5.3%)
+  #4 [WARNING ] Disk I/O    peak 108.1 KB/s | 2026-11-25 19:12:42 -> 19:13:14 (32s, 3 readings)
+  #5 [WARNING ] Disk I/O    peak  34.1 KB/s | 2026-11-25 19:13:49 (1 reading)
+  #6 [WARNING ] CPU         peak      29.0% | 2026-11-25 19:14:21 -> 19:15:01 (40s, 4 readings) | Top app: xfwm4(1610:5.3%)
+  #7 [WARNING ] Disk I/O    peak  21.5 KB/s | 2026-11-25 19:14:21 (1 reading)
+  #8 [WARNING ] Disk I/O    peak  32.4 KB/s | 2026-11-25 19:14:53 (1 reading)
+  #9 [WARNING ] Disk I/O    peak  47.5 KB/s | 2026-11-25 19:15:26 -> 19:15:57 (31s, 3 readings)
+  #10 [WARNING ] Disk I/O    peak  21.4 KB/s | 2026-11-25 19:16:29 (1 reading)
+  #11 [WARNING ] CPU         peak      47.4% | 2026-11-25 19:17:05 -> 19:17:09 (4s, 2 readings) | Top app: xfwm4(1610:5.3%)
+  #12 [WARNING ] Disk I/O    peak  36.1 KB/s | 2026-11-25 19:17:05 (1 reading)
+  #13 [WARNING ] CPU         peak      52.3% | 2026-11-25 19:50:46 -> 19:51:16 (30s, 8 readings) | Top app: zsh(202505:23.4%)
+  #14 [WARNING ] Disk I/O    peak  45.8 KB/s | 2026-11-25 19:50:48 (1 reading)
+  #15 [WARNING ] Disk I/O    peak  26.6 KB/s | 2026-11-25 19:53:30 (1 reading)
+  #16 [WARNING ] Disk I/O    peak  23.1 KB/s | 2026-11-25 19:54:05 (1 reading)
+  #17 [WARNING ] Memory      peak      28.2% | 2026-11-25 20:06:10 -> 20:06:15 (5s, 3 readings) | Top app: x-www-browser(210441:4.6%)
+  #18 [WARNING ] Memory      peak      28.2% | 2026-11-25 20:06:52 -> 20:07:03 (11s, 3 readings) | Top app: x-www-browser(210441:4.6%)
+  #19 [WARNING ] Disk I/O    peak  22.7 KB/s | 2026-11-25 20:07:03 (1 reading)
+  #20 [WARNING ] Memory      peak      28.2% | 2026-11-25 20:08:12 -> 20:08:54 (42s, 7 readings) | Top app: x-www-browser(210441:4.6%)
+  #21 [WARNING ] CPU         peak      27.8% | 2026-11-25 20:08:15 -> 20:08:20 (5s, 3 readings) | Top app: x-www-browser(210441:15.7%)
+  #22 [WARNING ] Disk I/O    peak 119.6 KB/s | 2026-11-25 20:08:15 (1 reading)
+  #23 [WARNING ] Memory      peak      28.8% | 2026-11-25 20:26:55 -> 20:27:20 (25s, 11 readings) | Top app: x-www-browser (5.3%)
+  #24 [WARNING ] CPU         peak      24.5% | 2026-11-25 20:26:57 -> 20:27:20 (23s, 8 readings) | Top app: x-www-browser (6.1%)
+  #25 [WARNING ] Disk I/O    peak 113.4 KB/s | 2026-11-25 20:27:07 (1 reading)
+  #26 [WARNING ] Memory      peak      28.3% | 2026-11-25 20:44:35 -> 20:44:43 (8s, 4 readings) | Top app: x-www-browser (4.8%)
+  #27 [WARNING ] CPU         peak      24.2% | 2026-11-25 20:44:37 -> 20:44:43 (6s, 3 readings) | Top app: xfwm4 (4.8%)
+  #28 [WARNING ] Disk I/O    peak  66.3 KB/s | 2026-11-25 20:44:37 (1 reading)
+
+Detailed Readings:
+  [2026-11-25 19:11:38] WARNING  Disk I/O     45.0 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 19:12:10] WARNING  Disk I/O     25.2 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 19:12:35] WARNING  CPU              26.0% -> much higher than typical (15.9%) | Top app: xfwm4(1610:5.3%)
+  [2026-11-25 19:12:39] WARNING  CPU              28.6% -> much higher than typical (15.9%) | Top app: xfwm4(1610:5.3%)
+  [2026-11-25 19:12:42] WARNING  CPU              31.8% -> much higher than typical (15.9%) | Top app: xfwm4(1610:5.3%)
+  [2026-11-25 19:12:42] WARNING  Disk I/O     27.7 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 19:12:46] WARNING  CPU              21.9% -> much higher than typical (15.9%) | Top app: xfwm4(1610:5.3%)
+  [2026-11-25 19:12:46] WARNING  Disk I/O     35.5 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 19:12:49] WARNING  CPU              22.9% -> much higher than typical (15.9%) | Top app: xfwm4(1610:5.3%)
+  [2026-11-25 19:12:53] WARNING  CPU              34.0% -> much higher than typical (15.9%) | Top app: xfwm4(1610:5.3%)
+  [2026-11-25 19:13:14] WARNING  Disk I/O    108.1 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 19:13:49] WARNING  Disk I/O     34.1 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 19:14:21] WARNING  CPU              23.0% -> much higher than typical (15.9%) | Top app: xfwm4(1610:5.3%)
+  [2026-11-25 19:14:21] WARNING  Disk I/O     21.5 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 19:14:36] WARNING  CPU              29.0% -> much higher than typical (15.9%) | Top app: xfwm4(1610:5.3%)
+  [2026-11-25 19:14:39] WARNING  CPU              28.5% -> much higher than typical (15.9%) | Top app: xfwm4(1610:5.3%)
+  [2026-11-25 19:14:53] WARNING  Disk I/O     32.4 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 19:15:01] WARNING  CPU              21.6% -> much higher than typical (15.9%) | Top app: xfwm4(1610:5.3%)
+  [2026-11-25 19:15:26] WARNING  Disk I/O     23.4 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 19:15:33] WARNING  Disk I/O     47.5 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 19:15:57] WARNING  Disk I/O     34.1 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 19:16:29] WARNING  Disk I/O     21.4 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 19:17:05] WARNING  CPU              47.4% -> much higher than typical (15.9%) | Top app: xfwm4(1610:5.3%)
+  [2026-11-25 19:17:05] WARNING  Disk I/O     36.1 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 19:17:09] WARNING  CPU              23.5% -> much higher than typical (15.9%) | Top app: glycin-svg(194312:8.5%)
+  [2026-11-25 19:50:46] WARNING  CPU              21.7% -> much higher than typical (15.9%) | Top app: xfwm4(1610:5.2%)
+  [2026-11-25 19:50:48] WARNING  Disk I/O     45.8 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 19:50:51] WARNING  CPU              33.5% -> much higher than typical (15.9%) | Top app: xfwm4(1610:5.2%)
+  [2026-11-25 19:50:53] WARNING  CPU              32.9% -> much higher than typical (15.9%) | Top app: glycin-svg(201830:21.5%)
+  [2026-11-25 19:51:06] WARNING  CPU              21.7% -> much higher than typical (15.9%) | Top app: xfwm4(1610:5.2%)
+  [2026-11-25 19:51:09] WARNING  CPU              29.7% -> much higher than typical (15.9%) | Top app: xfwm4(1610:5.2%)
+  [2026-11-25 19:51:11] WARNING  CPU              31.6% -> much higher than typical (15.9%) | Top app: xfwm4(1610:5.2%)
+  [2026-11-25 19:51:14] WARNING  CPU              29.7% -> much higher than typical (15.9%) | Top app: xfwm4(1610:5.2%)
+  [2026-11-25 19:51:16] WARNING  CPU              52.3% -> much higher than typical (15.9%) | Top app: zsh(202505:23.4%)
+  [2026-11-25 19:53:30] WARNING  Disk I/O     26.6 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 19:54:05] WARNING  Disk I/O     23.1 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 20:06:10] WARNING  Memory           28.2% -> much higher than typical (22.8%) | Top app: x-www-browser(210441:4.6%)
+  [2026-11-25 20:06:12] WARNING  Memory           28.2% -> much higher than typical (22.8%) | Top app: x-www-browser(210441:4.6%)
+  [2026-11-25 20:06:15] WARNING  Memory           28.2% -> much higher than typical (22.8%) | Top app: x-www-browser(210441:4.6%)
+  [2026-11-25 20:06:52] WARNING  Memory           28.2% -> much higher than typical (22.8%) | Top app: x-www-browser(210441:4.6%)
+  [2026-11-25 20:06:58] WARNING  Memory           28.2% -> much higher than typical (22.8%) | Top app: x-www-browser(210441:4.6%)
+  [2026-11-25 20:07:03] WARNING  Memory           28.2% -> much higher than typical (22.8%) | Top app: x-www-browser(210441:4.6%)
+  [2026-11-25 20:07:03] WARNING  Disk I/O     22.7 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 20:08:12] WARNING  Memory           28.2% -> much higher than typical (22.8%) | Top app: x-www-browser(210441:4.6%)
+  [2026-11-25 20:08:15] WARNING  CPU              27.8% -> much higher than typical (15.9%) | Top app: x-www-browser(210441:15.7%)
+  [2026-11-25 20:08:15] WARNING  Memory           28.1% -> much higher than typical (22.8%) | Top app: x-www-browser(210441:4.6%)
+  [2026-11-25 20:08:15] WARNING  Disk I/O    119.6 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 20:08:17] WARNING  CPU              24.1% -> much higher than typical (15.9%) | Top app: x-www-browser(210441:15.6%)
+  [2026-11-25 20:08:17] WARNING  Memory           28.1% -> much higher than typical (22.8%) | Top app: x-www-browser(210441:4.6%)
+  [2026-11-25 20:08:20] WARNING  CPU              22.2% -> much higher than typical (15.9%) | Top app: x-www-browser(210441:15.5%)
+  [2026-11-25 20:08:20] WARNING  Memory           28.1% -> much higher than typical (22.8%) | Top app: x-www-browser(210441:4.6%)
+  [2026-11-25 20:08:44] WARNING  Memory           28.1% -> much higher than typical (22.8%) | Top app: x-www-browser(210441:4.6%)
+  [2026-11-25 20:08:49] WARNING  Memory           28.1% -> much higher than typical (22.8%) | Top app: x-www-browser(210441:4.6%)
+  [2026-11-25 20:08:54] WARNING  Memory           28.1% -> much higher than typical (22.8%) | Top app: x-www-browser(210441:4.6%)
+  [2026-11-25 20:26:55] WARNING  Memory           28.8% -> much higher than typical (22.8%) | Top app: x-www-browser (5.3%)
+  [2026-11-25 20:26:57] WARNING  CPU              22.9% -> much higher than typical (15.9%) | Top app: x-www-browser (6.1%)
+  [2026-11-25 20:26:57] WARNING  Memory           28.8% -> much higher than typical (22.8%) | Top app: x-www-browser (5.3%)
+  [2026-11-25 20:27:00] WARNING  Memory           28.8% -> much higher than typical (22.8%) | Top app: x-www-browser (5.3%)
+  [2026-11-25 20:27:02] WARNING  CPU              23.6% -> much higher than typical (15.9%) | Top app: x-www-browser (6.1%)
+  [2026-11-25 20:27:02] WARNING  Memory           28.8% -> much higher than typical (22.8%) | Top app: x-www-browser (5.3%)
+  [2026-11-25 20:27:05] WARNING  CPU              22.6% -> much higher than typical (15.9%) | Top app: x-www-browser (6.1%)
+  [2026-11-25 20:27:05] WARNING  Memory           28.7% -> much higher than typical (22.8%) | Top app: x-www-browser (5.3%)
+  [2026-11-25 20:27:07] WARNING  CPU              23.6% -> much higher than typical (15.9%) | Top app: x-www-browser (6.1%)
+  [2026-11-25 20:27:07] WARNING  Memory           28.8% -> much higher than typical (22.8%) | Top app: x-www-browser (5.3%)
+  [2026-11-25 20:27:07] WARNING  Disk I/O    113.4 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 20:27:10] WARNING  CPU              21.8% -> much higher than typical (15.9%) | Top app: x-www-browser (6.1%)
+  [2026-11-25 20:27:10] WARNING  Memory           28.8% -> much higher than typical (22.8%) | Top app: x-www-browser (5.3%)
+  [2026-11-25 20:27:13] WARNING  CPU              22.9% -> much higher than typical (15.9%) | Top app: x-www-browser (6.1%)
+  [2026-11-25 20:27:13] WARNING  Memory           28.8% -> much higher than typical (22.8%) | Top app: x-www-browser (5.3%)
+  [2026-11-25 20:27:15] WARNING  CPU              24.5% -> much higher than typical (15.9%) | Top app: x-www-browser (6.1%)
+  [2026-11-25 20:27:15] WARNING  Memory           28.8% -> much higher than typical (22.8%) | Top app: x-www-browser (5.3%)
+  [2026-11-25 20:27:18] WARNING  Memory           28.8% -> much higher than typical (22.8%) | Top app: x-www-browser (5.3%)
+  [2026-11-25 20:27:20] WARNING  CPU              24.0% -> much higher than typical (15.9%) | Top app: x-www-browser (6.1%)
+  [2026-11-25 20:27:20] WARNING  Memory           28.8% -> much higher than typical (22.8%) | Top app: x-www-browser (5.3%)
+  [2026-11-25 20:44:35] WARNING  Memory           28.3% -> much higher than typical (22.8%) | Top app: x-www-browser (4.8%)
+  [2026-11-25 20:44:37] WARNING  CPU              24.2% -> much higher than typical (15.9%) | Top app: xfwm4 (4.8%)
+  [2026-11-25 20:44:37] WARNING  Memory           28.3% -> much higher than typical (22.8%) | Top app: x-www-browser (4.8%)
+  [2026-11-25 20:44:37] WARNING  Disk I/O     66.3 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 20:44:40] WARNING  CPU              22.8% -> much higher than typical (15.9%) | Top app: xfwm4 (4.8%)
+  [2026-11-25 20:44:40] WARNING  Memory           28.3% -> much higher than typical (22.8%) | Top app: x-www-browser (4.8%)
+  [2026-11-25 20:44:43] WARNING  CPU              23.1% -> much higher than typical (15.9%) | Top app: xfwm4 (4.8%)
+  [2026-11-25 20:44:43] WARNING  Memory           28.3% -> much higher than typical (22.8%) | Top app: x-www-browser (4.8%)
+
+Affected parts    : CPU (34), Memory (28), Disk I/O (20)
+Severity breakdown: 0 Critical, 82 Warning (28 grouped incident(s))
+
+--- What This Means ---
+  * CPU: High CPU slows down the computer — check or close the busiest app listed above.
+  * Memory: High memory usage — close unused browser tabs or memory-heavy apps.
+  * Disk I/O: Heavy disk reading/writing detected (for example, a large file copy, backup, or scan).
+============================================================================

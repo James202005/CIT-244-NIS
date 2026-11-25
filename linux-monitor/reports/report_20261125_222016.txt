@@ -1,0 +1,78 @@
+============================================================================
+  SYSTEM HEALTH & ANOMALY REPORT
+============================================================================
+Overall status    : ATTENTION NEEDED - 28 unusual reading(s) (5 critical, 23 warnings)
+Log checked       : /mnt/hgfs/vmshared/linux-monitor/logs/archives/logs_archive_20261125_205308.zip
+Readings checked  : 287
+Alert limits      : CPU over 90%, Disk Space over 90%, Memory over 85%
+Spike detection   : automatic (smart baseline)
+
+--- Typical System Usage (What Was Normal In This Log) ---
+Component     Unit     Typical     Lowest       Peak
+CPU           %           21.6        8.6      100.0
+Memory        %           28.0       22.6       28.8
+Disk Space    %           85.0       85.0       86.0
+Disk I/O      KB/s         0.0        0.0   108921.2
+Download      KB/s         0.0        0.0        7.1
+Upload        KB/s         0.0        0.0        7.1
+
+--- Unusual Activity Found: 28 reading(s) across 8 incident(s) (CRITICAL: 5, WARNING: 23) ---
+
+Grouped Incidents:
+  #1 [WARNING ] CPU         peak      47.4% | 2026-11-25 19:17:05 (1 reading) | Top app: Kali Desktop Manager (xfwm4) (5.3%)
+  #2 [WARNING ] CPU         peak      52.3% | 2026-11-25 19:51:16 (1 reading) | Top app: Terminal Shell (zsh) (23.4%)
+  #3 [CRITICAL] CPU         peak     100.0% | 2026-11-25 20:15:25 -> 20:15:36 (11s, 5 readings) | Top app: Terminal Shell (bash) (80.0%)
+  #4 [WARNING ] Disk I/O    peak 106.4 MB/s | 2026-11-25 20:15:25 (1 reading)
+  #5 [WARNING ] Download    peak   7.1 KB/s | 2026-11-25 20:15:25 -> 20:15:30 (5s, 3 readings)
+  #6 [WARNING ] Upload      peak   7.1 KB/s | 2026-11-25 20:15:25 -> 20:15:30 (5s, 3 readings)
+  #7 [WARNING ] CPU         peak      86.4% | 2026-11-25 20:45:46 -> 20:47:22 (96s, 13 readings) | Top app: Kali Desktop Manager (xfwm4) (4.8%)
+  #8 [WARNING ] Download    peak   4.5 KB/s | 2026-11-25 20:46:05 (1 reading)
+
+Detailed Readings:
+  [2026-11-25 19:17:05] WARNING  CPU              47.4% -> much higher than typical (21.6%) | Top app: Kali Desktop Manager (xfwm4) (5.3%)
+  [2026-11-25 19:51:16] WARNING  CPU              52.3% -> much higher than typical (21.6%) | Top app: Terminal Shell (zsh) (23.4%)
+  [2026-11-25 20:15:25] CRITICAL CPU              98.2% -> exceeded 90% alert limit; much higher than typical (21.6%) | Top app: Terminal Shell (bash) (58.6%)
+  [2026-11-25 20:15:25] WARNING  Disk I/O    106.4 MB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 20:15:25] WARNING  Download      7.0 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 20:15:25] WARNING  Upload        7.0 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 20:15:28] CRITICAL CPU              99.8% -> exceeded 90% alert limit; much higher than typical (21.6%) | Top app: Terminal Shell (bash) (71.3%)
+  [2026-11-25 20:15:28] WARNING  Download      7.1 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 20:15:28] WARNING  Upload        7.1 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 20:15:30] CRITICAL CPU             100.0% -> exceeded 90% alert limit; much higher than typical (21.6%) | Top app: Terminal Shell (bash) (76.4%)
+  [2026-11-25 20:15:30] WARNING  Download      6.7 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 20:15:30] WARNING  Upload        6.7 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 20:15:33] CRITICAL CPU              99.8% -> exceeded 90% alert limit; much higher than typical (21.6%) | Top app: Terminal Shell (bash) (78.3%)
+  [2026-11-25 20:15:36] CRITICAL CPU             100.0% -> exceeded 90% alert limit; much higher than typical (21.6%) | Top app: Terminal Shell (bash) (80.0%)
+  [2026-11-25 20:45:46] WARNING  CPU              56.2% -> much higher than typical (21.6%) | Top app: System Image Loader (glycin) (11.4%)
+  [2026-11-25 20:45:57] WARNING  CPU              36.5% -> much higher than typical (21.6%) | Top app: Kali Desktop Manager (xfwm4) (4.8%)
+  [2026-11-25 20:46:02] WARNING  CPU              40.2% -> much higher than typical (21.6%) | Top app: Kali Desktop Manager (xfwm4) (4.8%)
+  [2026-11-25 20:46:05] WARNING  CPU              86.4% -> much higher than typical (21.6%) | Top app: Kali Desktop Manager (xfwm4) (4.8%)
+  [2026-11-25 20:46:05] WARNING  Download      4.5 KB/s -> much higher than typical (0.0KB/s)
+  [2026-11-25 20:46:08] WARNING  CPU              45.4% -> much higher than typical (21.6%) | Top app: System Image Loader (glycin) (20.7%)
+  [2026-11-25 20:46:35] WARNING  CPU              55.4% -> much higher than typical (21.6%) | Top app: Kali Desktop Manager (xfwm4) (4.8%)
+  [2026-11-25 20:46:38] WARNING  CPU              71.4% -> much higher than typical (21.6%) | Top app: Kali Desktop Manager (xfwm4) (4.8%)
+  [2026-11-25 20:46:41] WARNING  CPU              38.8% -> much higher than typical (21.6%) | Top app: Kali Desktop Manager (xfwm4) (4.8%)
+  [2026-11-25 20:47:03] WARNING  CPU              54.8% -> much higher than typical (21.6%) | Top app: Kali Desktop Manager (xfwm4) (4.8%)
+  [2026-11-25 20:47:05] WARNING  CPU              55.4% -> much higher than typical (21.6%) | Top app: Kali Desktop Manager (xfwm4) (4.8%)
+  [2026-11-25 20:47:12] WARNING  CPU              64.6% -> much higher than typical (21.6%) | Top app: System Image Loader (glycin) (5.1%)
+  [2026-11-25 20:47:14] WARNING  CPU              54.1% -> much higher than typical (21.6%) | Top app: Kali Desktop Manager (xfwm4) (4.8%)
+  [2026-11-25 20:47:22] WARNING  CPU              43.0% -> much higher than typical (21.6%) | Top app: Kali Desktop Manager (xfwm4) (4.8%)
+
+Affected parts    : CPU (20), Download (4), Upload (3), Disk I/O (1)
+Severity breakdown: 5 Critical, 23 Warning (8 grouped incident(s))
+
+--- What This Means ---
+  * CPU: High CPU slows down the computer — check or close the busiest app listed above.
+  * Download: Unusual download spike — check active downloads, updates, or streaming.
+  * Upload: Unusual upload spike — check file uploads, backups, or background transfers.
+  * Disk I/O: Heavy disk reading/writing detected (for example, a large file copy, backup, or scan).
+
+--- Top Resource-Heavy Apps (Log Summary) ---
+App Name                     Resource    Peak  Typical   Times #1  Recommendation
+Terminal Shell (bash)        CPU        80.0%    72.9%      5/287  System service (keep running)
+Firefox Web Browser          CPU        24.1%    11.3%     37/287  Safe to close if unused
+Terminal Shell (zsh)         CPU        23.4%    23.4%      1/287  System service (keep running)
+System Image Loader (glycin) CPU        21.5%    13.4%      7/287  System service (keep running)
+Firefox Web Browser          Memory      5.3%     4.1%    281/287  Safe to close if unused
+Kali Desktop Manager (xfwm4) CPU         5.3%     5.0%    229/287  System service (keep running)
+============================================================================

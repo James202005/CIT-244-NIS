@@ -1,0 +1,27 @@
+============================================================================
+  SYSTEM HEALTH & ANOMALY REPORT
+============================================================================
+Overall status    : HEALTHY - everything is running normally
+Log checked       : /mnt/hgfs/vmshared/linux-monitor/logs/system_monitor.log
+Readings checked  : 63
+Alert limits      : CPU over 90%, Disk Space over 90%, Memory over 85%
+Spike detection   : automatic (smart baseline)
+
+--- Typical System Usage (What Was Normal In This Log) ---
+Component     Unit     Typical     Lowest       Peak
+CPU           %           21.9       17.2       28.9
+Memory        %           23.5       23.4       23.6
+Disk Space    %           85.0       85.0       85.0
+Disk I/O      KB/s         0.0        0.0       94.5
+Download      KB/s         0.0        0.0        0.1
+Upload        KB/s         0.0        0.0        0.0
+
+--- Unusual Activity Found: 0 reading(s) across 0 incident(s) (CRITICAL: 0, WARNING: 0) ---
+None - all readings are within normal ranges.
+
+--- Top Resource-Heavy Apps (Log Summary) ---
+App Name                     Resource    Peak  Typical   Times #1  Recommendation
+System Image Loader (glycin) CPU        12.7%     6.1%       3/63  System service (keep running)
+Firefox Web Browser          Memory      3.4%     3.4%      63/63  Safe to close if unused
+Kali Desktop Manager (xfwm4) CPU         2.1%     2.1%      60/63  System service (keep running)
+============================================================================

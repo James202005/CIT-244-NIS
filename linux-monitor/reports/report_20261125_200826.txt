@@ -1,0 +1,85 @@
+==========================================================================
+  ANOMALY REPORT - Linux System Performance Monitor
+==========================================================================
+Log file          : /mnt/hgfs/vmshared/linux-monitor/logs/system_monitor.log
+Readings analyzed : 145  (baseline window: 145)
+Malformed lines   : 0 (skipped)
+Thresholds        : CPU>90%, Disk>90%, Memory>85%
+Baseline rule     : robust (spikes only), > 2sigma (min 5 readings)
+
+--- Baseline statistics (window used for comparison) ---
+Metric        Unit      Median     Spread        Min        Max
+CPU           %           15.7        2.1        8.6       52.3
+Memory        %           22.8        1.0       22.6       28.2
+Disk          %           85.0        0.0       85.0       85.0
+Disk I/O      KB/s         0.0       10.0        0.0      119.6
+Network in    KB/s         0.0        1.0        0.0        0.1
+Network out   KB/s         0.0        1.0        0.0        0.1
+
+--- Anomalies found: 62 (CRITICAL: 0, WARNING: 62) ---
+[2026-11-25 19:11:38] WARNING  Disk I/O      45.0KB/s <- baseline HIGH (median=0.0, spread=10.0, >2sigma)
+[2026-11-25 19:12:10] WARNING  Disk I/O      25.2KB/s <- baseline HIGH (median=0.0, spread=10.0, >2sigma)
+[2026-11-25 19:12:35] WARNING  CPU              26.0% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.3%)]
+[2026-11-25 19:12:39] WARNING  CPU              28.6% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.3%)]
+[2026-11-25 19:12:42] WARNING  CPU              31.8% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.3%)]
+[2026-11-25 19:12:42] WARNING  Disk I/O      27.7KB/s <- baseline HIGH (median=0.0, spread=10.0, >2sigma)
+[2026-11-25 19:12:46] WARNING  CPU              21.9% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.3%)]
+[2026-11-25 19:12:46] WARNING  Disk I/O      35.5KB/s <- baseline HIGH (median=0.0, spread=10.0, >2sigma)
+[2026-11-25 19:12:49] WARNING  CPU              22.9% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.3%)]
+[2026-11-25 19:12:53] WARNING  CPU              34.0% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.3%)]
+[2026-11-25 19:13:14] WARNING  Disk I/O     108.1KB/s <- baseline HIGH (median=0.0, spread=10.0, >2sigma)
+[2026-11-25 19:13:49] WARNING  Disk I/O      34.1KB/s <- baseline HIGH (median=0.0, spread=10.0, >2sigma)
+[2026-11-25 19:13:53] WARNING  CPU              19.9% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: glycin-svg(189798:16.9%)]
+[2026-11-25 19:14:21] WARNING  CPU              23.0% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.3%)]
+[2026-11-25 19:14:21] WARNING  Disk I/O      21.5KB/s <- baseline HIGH (median=0.0, spread=10.0, >2sigma)
+[2026-11-25 19:14:36] WARNING  CPU              29.0% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.3%)]
+[2026-11-25 19:14:39] WARNING  CPU              28.5% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.3%)]
+[2026-11-25 19:14:53] WARNING  Disk I/O      32.4KB/s <- baseline HIGH (median=0.0, spread=10.0, >2sigma)
+[2026-11-25 19:15:01] WARNING  CPU              21.6% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.3%)]
+[2026-11-25 19:15:26] WARNING  Disk I/O      23.4KB/s <- baseline HIGH (median=0.0, spread=10.0, >2sigma)
+[2026-11-25 19:15:33] WARNING  Disk I/O      47.5KB/s <- baseline HIGH (median=0.0, spread=10.0, >2sigma)
+[2026-11-25 19:15:57] WARNING  Disk I/O      34.1KB/s <- baseline HIGH (median=0.0, spread=10.0, >2sigma)
+[2026-11-25 19:16:05] WARNING  CPU              19.9% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.3%)]
+[2026-11-25 19:16:29] WARNING  Disk I/O      21.4KB/s <- baseline HIGH (median=0.0, spread=10.0, >2sigma)
+[2026-11-25 19:17:05] WARNING  CPU              47.4% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.3%)]
+[2026-11-25 19:17:05] WARNING  Disk I/O      36.1KB/s <- baseline HIGH (median=0.0, spread=10.0, >2sigma)
+[2026-11-25 19:17:09] WARNING  CPU              23.5% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: glycin-svg(194312:8.5%)]
+[2026-11-25 19:50:46] WARNING  CPU              21.7% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.2%)]
+[2026-11-25 19:50:48] WARNING  CPU              21.1% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.2%)]
+[2026-11-25 19:50:48] WARNING  Disk I/O      45.8KB/s <- baseline HIGH (median=0.0, spread=10.0, >2sigma)
+[2026-11-25 19:50:51] WARNING  CPU              33.5% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.2%)]
+[2026-11-25 19:50:53] WARNING  CPU              32.9% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: glycin-svg(201830:21.5%)]
+[2026-11-25 19:50:56] WARNING  CPU              21.1% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.2%)]
+[2026-11-25 19:51:01] WARNING  CPU              21.2% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.2%)]
+[2026-11-25 19:51:06] WARNING  CPU              21.7% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.2%)]
+[2026-11-25 19:51:09] WARNING  CPU              29.7% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.2%)]
+[2026-11-25 19:51:11] WARNING  CPU              31.6% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.2%)]
+[2026-11-25 19:51:14] WARNING  CPU              29.7% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.2%)]
+[2026-11-25 19:51:16] WARNING  CPU              52.3% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: zsh(202505:23.4%)]
+[2026-11-25 19:53:30] WARNING  CPU              19.9% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.2%)]
+[2026-11-25 19:53:30] WARNING  Disk I/O      26.6KB/s <- baseline HIGH (median=0.0, spread=10.0, >2sigma)
+[2026-11-25 19:53:35] WARNING  CPU              20.5% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.2%)]
+[2026-11-25 19:54:05] WARNING  Disk I/O      23.1KB/s <- baseline HIGH (median=0.0, spread=10.0, >2sigma)
+[2026-11-25 19:58:47] WARNING  CPU              20.2% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.1%)]
+[2026-11-25 19:58:49] WARNING  CPU              21.3% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: xfwm4(1610:5.1%)]
+[2026-11-25 20:06:10] WARNING  Memory           28.2% <- baseline HIGH (median=22.8, spread=1.0, >2sigma) [culprit: x-www-browser(210441:4.6%)]
+[2026-11-25 20:06:12] WARNING  CPU              20.7% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: x-www-browser(210441:23.9%)]
+[2026-11-25 20:06:12] WARNING  Memory           28.2% <- baseline HIGH (median=22.8, spread=1.0, >2sigma) [culprit: x-www-browser(210441:4.6%)]
+[2026-11-25 20:06:15] WARNING  CPU              21.1% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: x-www-browser(210441:23.6%)]
+[2026-11-25 20:06:15] WARNING  Memory           28.2% <- baseline HIGH (median=22.8, spread=1.0, >2sigma) [culprit: x-www-browser(210441:4.6%)]
+[2026-11-25 20:06:52] WARNING  Memory           28.2% <- baseline HIGH (median=22.8, spread=1.0, >2sigma) [culprit: x-www-browser(210441:4.6%)]
+[2026-11-25 20:06:58] WARNING  Memory           28.2% <- baseline HIGH (median=22.8, spread=1.0, >2sigma) [culprit: x-www-browser(210441:4.6%)]
+[2026-11-25 20:07:03] WARNING  Memory           28.2% <- baseline HIGH (median=22.8, spread=1.0, >2sigma) [culprit: x-www-browser(210441:4.6%)]
+[2026-11-25 20:07:03] WARNING  Disk I/O      22.7KB/s <- baseline HIGH (median=0.0, spread=10.0, >2sigma)
+[2026-11-25 20:08:12] WARNING  Memory           28.2% <- baseline HIGH (median=22.8, spread=1.0, >2sigma) [culprit: x-www-browser(210441:4.6%)]
+[2026-11-25 20:08:15] WARNING  CPU              27.8% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: x-www-browser(210441:15.7%)]
+[2026-11-25 20:08:15] WARNING  Memory           28.1% <- baseline HIGH (median=22.8, spread=1.0, >2sigma) [culprit: x-www-browser(210441:4.6%)]
+[2026-11-25 20:08:15] WARNING  Disk I/O     119.6KB/s <- baseline HIGH (median=0.0, spread=10.0, >2sigma)
+[2026-11-25 20:08:17] WARNING  CPU              24.1% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: x-www-browser(210441:15.6%)]
+[2026-11-25 20:08:17] WARNING  Memory           28.1% <- baseline HIGH (median=22.8, spread=1.0, >2sigma) [culprit: x-www-browser(210441:4.6%)]
+[2026-11-25 20:08:20] WARNING  CPU              22.2% <- baseline HIGH (median=15.7, spread=2.1, >2sigma) [culprit: x-www-browser(210441:15.5%)]
+[2026-11-25 20:08:20] WARNING  Memory           28.1% <- baseline HIGH (median=22.8, spread=1.0, >2sigma) [culprit: x-www-browser(210441:4.6%)]
+
+Summary by component : CPU: 34, Disk I/O: 18, Memory: 10
+Summary by severity  : CRITICAL: 0, WARNING: 62
+==========================================================================
